@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_press_dye_red"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:pressred",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "item": "emomcemczhshkqzhchz:pressblank"
+      },
+      {
+        "item": "minecraft:red_dye"
+      }
+    ]
+  }
+}

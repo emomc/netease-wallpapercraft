@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:presswool"
+    },
+    "components": {
+      "minecraft:icon": "wallpapercraft_presswool",
+      "minecraft:hand_equipped": false
+    }
+  }
+}

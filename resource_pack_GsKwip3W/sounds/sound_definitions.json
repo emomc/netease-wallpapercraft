@@ -1,0 +1,11 @@
+{
+  "format_version": "1.14.0",
+  "sound_definitions": {
+    "wallpapercraft.block_change": {
+      "category": "block",
+      "sounds": [
+        "sounds/wallpapercraft/block_change_in_world"
+      ]
+    }
+  }
+}

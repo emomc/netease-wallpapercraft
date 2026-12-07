@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:pressfrostedglass"
+    },
+    "components": {
+      "minecraft:icon": "wallpapercraft_pressfrostedglass",
+      "minecraft:hand_equipped": false
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "emomcemczhshkqzhchz:damaskbrown_2",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

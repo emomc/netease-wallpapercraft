@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:pressstonebrick"
+    },
+    "components": {
+      "minecraft:icon": "wallpapercraft_pressstonebrick",
+      "minecraft:hand_equipped": false
+    }
+  }
+}

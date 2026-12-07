@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "emomcemczhshkqzhchz:brickblue_13",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

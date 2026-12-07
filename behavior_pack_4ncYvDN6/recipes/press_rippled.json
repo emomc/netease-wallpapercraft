@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_press_rippled"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:pressrippled",
+      "count": 1
+    },
+    "pattern": [
+      "mb"
+    ],
+    "key": {
+      "m": {
+        "item": "minecraft:string"
+      },
+      "b": {
+        "item": "emomcemczhshkqzhchz:pressblank"
+      }
+    }
+  }
+}

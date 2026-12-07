@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_solidgray_0_fromhardened"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:solidgray_0",
+      "count": 8
+    },
+    "pattern": [
+      "ccc",
+      "chc",
+      "ccc"
+    ],
+    "key": {
+      "c": {
+        "item": "minecraft:cobblestone"
+      },
+      "h": {
+        "item": "emomcemczhshkqzhchz:hardened"
+      }
+    }
+  }
+}

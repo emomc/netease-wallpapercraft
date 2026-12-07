@@ -1,0 +1,23 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_press_variant3_promote"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:pressvariant3",
+      "count": 1
+    },
+    "ingredients": [
+      {
+        "item": "emomcemczhshkqzhchz:pressvariant2"
+      }
+    ]
+  }
+}

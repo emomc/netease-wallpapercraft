@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_press_frostedglass_1"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:pressfrostedglass",
+      "count": 1
+    },
+    "pattern": [
+      "mbd"
+    ],
+    "key": {
+      "m": {
+        "item": "minecraft:glass"
+      },
+      "b": {
+        "item": "emomcemczhshkqzhchz:pressblank"
+      },
+      "d": {
+        "item": "minecraft:red_sand"
+      }
+    }
+  }
+}

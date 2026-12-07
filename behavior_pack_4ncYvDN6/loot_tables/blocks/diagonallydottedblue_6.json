@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "emomcemczhshkqzhchz:diagonallydottedblue_6",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

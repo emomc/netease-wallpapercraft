@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:pressvariant3"
+    },
+    "components": {
+      "minecraft:icon": "wallpapercraft_pressvariant3",
+      "minecraft:hand_equipped": false
+    }
+  }
+}

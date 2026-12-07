@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_solidgray_0_clayball"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:solidgray_0",
+      "count": 4
+    },
+    "pattern": [
+      " c ",
+      "csc",
+      " c "
+    ],
+    "key": {
+      "c": {
+        "item": "minecraft:clay_ball"
+      },
+      "s": {
+        "item": "minecraft:cobblestone"
+      }
+    }
+  }
+}

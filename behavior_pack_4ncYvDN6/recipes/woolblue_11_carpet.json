@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_woolblue_11_carpet"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:woolblue_11_carpet",
+      "count": 3
+    },
+    "pattern": [
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "emomcemczhshkqzhchz:woolblue_11"
+      }
+    }
+  }
+}

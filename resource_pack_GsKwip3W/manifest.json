@@ -1,0 +1,38 @@
+{
+  "format_version": 2,
+  "header": {
+    "description": "WallpaperCraft NetEase port. Original textures and MIT attribution included.",
+    "min_engine_version": [
+      1,
+      21,
+      80
+    ],
+    "name": "WallpaperCraft - Resources",
+    "uuid": "1680ca34-8c04-41f9-b2bc-10bbee7077ea",
+    "version": [
+      1,
+      2,
+      3
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "08da7f41-9b3c-416f-bde8-a6d3941ddc89",
+      "version": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Ommina",
+      "AarronMc",
+      "oliviaoliviasson",
+      "toby20_"
+    ],
+    "url": "https://github.com/Ommina/WallpaperCraft"
+  }
+}

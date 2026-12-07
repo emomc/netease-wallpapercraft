@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_press_colouredbrick_6"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:presscolouredbrick",
+      "count": 1
+    },
+    "pattern": [
+      "mbd"
+    ],
+    "key": {
+      "m": {
+        "item": "minecraft:brick_block"
+      },
+      "b": {
+        "item": "emomcemczhshkqzhchz:pressblank"
+      },
+      "d": {
+        "item": "minecraft:pink_dye"
+      }
+    }
+  }
+}

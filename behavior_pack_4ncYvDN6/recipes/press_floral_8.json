@@ -1,0 +1,29 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_press_floral_8"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:pressfloral",
+      "count": 1
+    },
+    "pattern": [
+      "mb"
+    ],
+    "key": {
+      "m": {
+        "item": "minecraft:pink_tulip"
+      },
+      "b": {
+        "item": "emomcemczhshkqzhchz:pressblank"
+      }
+    }
+  }
+}

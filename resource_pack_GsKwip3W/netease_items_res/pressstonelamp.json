@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:pressstonelamp"
+    },
+    "components": {
+      "minecraft:icon": "wallpapercraft_pressstonelamp",
+      "minecraft:hand_equipped": false
+    }
+  }
+}

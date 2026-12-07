@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:block": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:hardened",
+      "category": "wallpapercraft",
+      "register_to_create_menu": true
+    },
+    "components": {
+      "minecraft:geometry": "minecraft:geometry.full_block",
+      "minecraft:material_instances": {
+        "*": {
+          "texture": "wallpapercraft_hardened",
+          "render_method": "opaque",
+          "ambient_occlusion": true
+        }
+      },
+      "minecraft:destructible_by_mining": {
+        "seconds_to_destroy": 2.0
+      },
+      "minecraft:destructible_by_explosion": {
+        "explosion_resistance": 2.0
+      },
+      "minecraft:light_emission": 0,
+      "minecraft:light_dampening": 15,
+      "minecraft:friction": 0.6,
+      "minecraft:loot": "loot_tables/blocks/hardened.json",
+      "minecraft:display_name": "tile.emomcemczhshkqzhchz:hardened.name"
+    }
+  }
+}

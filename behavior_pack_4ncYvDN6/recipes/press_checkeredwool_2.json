@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_press_checkeredwool_2"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:presscheckeredwool",
+      "count": 1
+    },
+    "pattern": [
+      "wbm"
+    ],
+    "key": {
+      "m": {
+        "item": "minecraft:jungle_trapdoor"
+      },
+      "b": {
+        "item": "emomcemczhshkqzhchz:pressblank"
+      },
+      "w": {
+        "tag": "minecraft:wool"
+      }
+    }
+  }
+}

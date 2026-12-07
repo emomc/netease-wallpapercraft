@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:pressgreen"
+    },
+    "components": {
+      "minecraft:icon": "wallpapercraft_pressgreen",
+      "minecraft:hand_equipped": false
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_press_stonelamp"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:pressstonelamp",
+      "count": 1
+    },
+    "pattern": [
+      "mbd"
+    ],
+    "key": {
+      "m": {
+        "item": "minecraft:stone"
+      },
+      "b": {
+        "item": "emomcemczhshkqzhchz:pressblank"
+      },
+      "d": {
+        "item": "minecraft:glowstone"
+      }
+    }
+  }
+}

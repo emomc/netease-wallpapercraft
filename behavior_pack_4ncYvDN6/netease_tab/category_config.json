@@ -1,0 +1,10 @@
+{
+  "category": [
+    {
+      "name": "wallpapercraft",
+      "labelText": "itemCategory.name.wallpapercraft",
+      "icon": "textures/items/wallpapercraft/paintbrush",
+      "sort_by_identifier": false
+    }
+  ]
+}

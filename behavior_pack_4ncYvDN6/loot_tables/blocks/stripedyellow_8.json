@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "emomcemczhshkqzhchz:stripedyellow_8",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

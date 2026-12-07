@@ -1,0 +1,6 @@
+WallpaperCraft NetEase port
+https://github.com/Ommina/WallpaperCraft
+Source: f10e06939aa3eb8bcd04594e016eeac2fa728555
+MIT license: see LICENSE-WallpaperCraft.txt.
+Code: Ommina. Original textures: AarronMc / oliviaoliviasson.
+Wood plank textures: toby20_. This is an independent port, not an official release.

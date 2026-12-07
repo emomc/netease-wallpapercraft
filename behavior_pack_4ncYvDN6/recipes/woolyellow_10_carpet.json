@@ -1,0 +1,26 @@
+{
+  "format_version": "1.20.10",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:recipe_woolyellow_10_carpet"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": {
+      "context": "AlwaysUnlocked"
+    },
+    "result": {
+      "item": "emomcemczhshkqzhchz:woolyellow_10_carpet",
+      "count": 3
+    },
+    "pattern": [
+      "##"
+    ],
+    "key": {
+      "#": {
+        "item": "emomcemczhshkqzhchz:woolyellow_10"
+      }
+    }
+  }
+}

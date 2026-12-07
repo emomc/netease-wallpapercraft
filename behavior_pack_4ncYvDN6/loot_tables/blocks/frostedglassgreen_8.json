@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "emomcemczhshkqzhchz:frostedglassgreen_8",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

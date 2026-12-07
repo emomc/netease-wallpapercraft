@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "emomcemczhshkqzhchz:pressblank"
+    },
+    "components": {
+      "minecraft:icon": "wallpapercraft_pressblank",
+      "minecraft:hand_equipped": false
+    }
+  }
+}

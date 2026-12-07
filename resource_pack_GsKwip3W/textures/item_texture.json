@@ -1,0 +1,141 @@
+{
+  "resource_pack_name": "wallpapercraft",
+  "texture_name": "atlas.items",
+  "texture_data": {
+    "wallpapercraft_paintbrush": {
+      "textures": "textures/items/wallpapercraft/paintbrush"
+    },
+    "wallpapercraft_pressblank": {
+      "textures": "textures/items/wallpapercraft/pressblank"
+    },
+    "wallpapercraft_pressauralamp": {
+      "textures": "textures/items/wallpapercraft/pressauralamp"
+    },
+    "wallpapercraft_presssolid": {
+      "textures": "textures/items/wallpapercraft/presssolid"
+    },
+    "wallpapercraft_pressbrick": {
+      "textures": "textures/items/wallpapercraft/pressbrick"
+    },
+    "wallpapercraft_presscheckeredwool": {
+      "textures": "textures/items/wallpapercraft/presscheckeredwool"
+    },
+    "wallpapercraft_pressclay": {
+      "textures": "textures/items/wallpapercraft/pressclay"
+    },
+    "wallpapercraft_presscolouredbrick": {
+      "textures": "textures/items/wallpapercraft/presscolouredbrick"
+    },
+    "wallpapercraft_pressdamask": {
+      "textures": "textures/items/wallpapercraft/pressdamask"
+    },
+    "wallpapercraft_pressdiagonallydotted": {
+      "textures": "textures/items/wallpapercraft/pressdiagonallydotted"
+    },
+    "wallpapercraft_pressdotted": {
+      "textures": "textures/items/wallpapercraft/pressdotted"
+    },
+    "wallpapercraft_pressfancytiles": {
+      "textures": "textures/items/wallpapercraft/pressfancytiles"
+    },
+    "wallpapercraft_pressfloral": {
+      "textures": "textures/items/wallpapercraft/pressfloral"
+    },
+    "wallpapercraft_pressfrostedglass": {
+      "textures": "textures/items/wallpapercraft/pressfrostedglass"
+    },
+    "wallpapercraft_pressrippled": {
+      "textures": "textures/items/wallpapercraft/pressrippled"
+    },
+    "wallpapercraft_pressstonebrick": {
+      "textures": "textures/items/wallpapercraft/pressstonebrick"
+    },
+    "wallpapercraft_pressstonelamp": {
+      "textures": "textures/items/wallpapercraft/pressstonelamp"
+    },
+    "wallpapercraft_pressstriped": {
+      "textures": "textures/items/wallpapercraft/pressstriped"
+    },
+    "wallpapercraft_presstexturedglass": {
+      "textures": "textures/items/wallpapercraft/presstexturedglass"
+    },
+    "wallpapercraft_presstintedglass": {
+      "textures": "textures/items/wallpapercraft/presstintedglass"
+    },
+    "wallpapercraft_presswoodplank": {
+      "textures": "textures/items/wallpapercraft/presswoodplank"
+    },
+    "wallpapercraft_presswool": {
+      "textures": "textures/items/wallpapercraft/presswool"
+    },
+    "wallpapercraft_pressblue": {
+      "textures": "textures/items/wallpapercraft/presscolourblue"
+    },
+    "wallpapercraft_pressbrown": {
+      "textures": "textures/items/wallpapercraft/presscolourbrown"
+    },
+    "wallpapercraft_presscyan": {
+      "textures": "textures/items/wallpapercraft/presscolourcyan"
+    },
+    "wallpapercraft_pressgray": {
+      "textures": "textures/items/wallpapercraft/presscolourgray"
+    },
+    "wallpapercraft_pressgreen": {
+      "textures": "textures/items/wallpapercraft/presscolourgreen"
+    },
+    "wallpapercraft_presspurple": {
+      "textures": "textures/items/wallpapercraft/presscolourpurple"
+    },
+    "wallpapercraft_pressred": {
+      "textures": "textures/items/wallpapercraft/presscolourred"
+    },
+    "wallpapercraft_pressyellow": {
+      "textures": "textures/items/wallpapercraft/presscolouryellow"
+    },
+    "wallpapercraft_pressvariant0": {
+      "textures": "textures/items/wallpapercraft/pressvariant-1"
+    },
+    "wallpapercraft_pressvariant1": {
+      "textures": "textures/items/wallpapercraft/pressvariant-2"
+    },
+    "wallpapercraft_pressvariant2": {
+      "textures": "textures/items/wallpapercraft/pressvariant-3"
+    },
+    "wallpapercraft_pressvariant3": {
+      "textures": "textures/items/wallpapercraft/pressvariant-4"
+    },
+    "wallpapercraft_pressvariant4": {
+      "textures": "textures/items/wallpapercraft/pressvariant-5"
+    },
+    "wallpapercraft_pressvariant5": {
+      "textures": "textures/items/wallpapercraft/pressvariant-6"
+    },
+    "wallpapercraft_pressvariant6": {
+      "textures": "textures/items/wallpapercraft/pressvariant-7"
+    },
+    "wallpapercraft_pressvariant7": {
+      "textures": "textures/items/wallpapercraft/pressvariant-8"
+    },
+    "wallpapercraft_pressvariant8": {
+      "textures": "textures/items/wallpapercraft/pressvariant-9"
+    },
+    "wallpapercraft_pressvariant9": {
+      "textures": "textures/items/wallpapercraft/pressvariant-10"
+    },
+    "wallpapercraft_pressvariant10": {
+      "textures": "textures/items/wallpapercraft/pressvariant-11"
+    },
+    "wallpapercraft_pressvariant11": {
+      "textures": "textures/items/wallpapercraft/pressvariant-12"
+    },
+    "wallpapercraft_pressvariant12": {
+      "textures": "textures/items/wallpapercraft/pressvariant-13"
+    },
+    "wallpapercraft_pressvariant13": {
+      "textures": "textures/items/wallpapercraft/pressvariant-14"
+    },
+    "wallpapercraft_pressvariant14": {
+      "textures": "textures/items/wallpapercraft/pressvariant-15"
+    }
+  }
+}
